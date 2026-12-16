@@ -16,7 +16,7 @@ Rio de Janeiro — Campus Niterói
 | **Repositório GitHub** | https://github.com/Marc3lin-facul/Projeto_Solucao_Dados_CantinaSolidaria |
 | **SGBD relacional e ambiente** | MySQL Community Server 8.0.46 (Ambiente Local — Windows) |
 | **SGBD NoSQL e ambiente** | MongoDB 8.0 — orientado a documentos (MongoDB Atlas, cluster gratuito M0 em nuvem; mongosh e MongoDB Compass) |
-| **Ferramentas analíticas/ETL** | [Preencher na APD7] |
+
 
 
 ### CONTROLE DE VERSÕES DA DOCUMENTAÇÃO
@@ -28,7 +28,7 @@ Rio de Janeiro — Campus Niterói
 | 1.2 | 17/11/2026 | APD3 | Marcelo |  Inclusão das políticas de administração, segurança e integridade (criação de papéis, usuários, privilégios GRANT/REVOKE e testes). |
 | 1.3 | 15/12/2026 | APD6 | Gabriel | Inclusão da seção de banco de dados NoSQL (MongoDB): modelo de documentos, scripts de criação, carga e CRUD, integração com o MySQL (ETL) e roteiro de evidências. |
 | 1.4 | 16/12/2026 | APD6 | Gabriel | Revisão geral: caminhos de scripts e evidências corrigidos para os nomes reais do repositório, links clicáveis, inclusão do script de testes de permissões da APD3 e registro da execução da APD6 no MongoDB Atlas. |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] | [Preencher] |
+
 
 ---
 
@@ -351,58 +351,8 @@ Execução registrada em 15/12/2026 no MongoDB Atlas (cluster gratuito M0, Mongo
 
 ---
 
-## 6. APD7 – SOLUÇÃO ANALÍTICA E APOIO À TOMADA DE DECISÕES
 
-### 6.1 Objetivo da análise e indicadores propostos
-
-| Indicador / pergunta de negócio | Dados necessários | Utilidade para decisão |
-| :--- | :--- | :--- |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-
-### 6.2 Fontes de dados e processo simplificado de ETL
-
-| Etapa (E/T/L) | Origem/destino e operação realizada | Ferramenta / arquivo no GitHub |
-| :--- | :--- | :--- |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-
-### 6.3 Estrutura analítica e modelagem dimensional
-
-[INSERIR DIAGRAMA DA BASE ANALÍTICA / MODELO DIMENSIONAL]
-
-| Tabela | Tipo (fato/dimensão) | Granularidade / atributos principais | Relacionamentos |
-| :--- | :--- | :--- | :--- |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-
-### 6.4 Indicadores, relatórios e/ou dashboards produzidos
-
-| Indicador / visualização | Cálculo / origem dos dados | Interpretação / decisão apoiada | Arquivo / link |
-| :--- | :--- | :--- | :--- |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] | [Preencher] |
-
-### 6.5 Decisões técnicas, testes e evidências da APD7
-
-[Descreva brevemente as principais decisões técnicas e justificativas.]
-
-| Evidência | Execução / resultado demonstrado | Caminho/link no GitHub |
-| :--- | :--- | :--- |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-| [Preencher] | [Preencher] | [Preencher] |
-
----
-
-## 7. ORGANIZAÇÃO DOS ARTEFATOS E ORIENTAÇÕES PARA VERIFICAÇÃO
+## 6. ORGANIZAÇÃO DOS ARTEFATOS E ORIENTAÇÕES PARA VERIFICAÇÃO
 
 | APD | Pasta/arquivos no GitHub | Instruções de execução / verificação |
 | :--- | :--- | :--- |
@@ -410,6 +360,5 @@ Execução registrada em 15/12/2026 no MongoDB Atlas (cluster gratuito M0, Mongo
 | **APD2** | [`02_scripts_sql/APD2/rotinas.sql`](../02_scripts_sql/APD2/rotinas.sql)  <br>[`02_scripts_sql/APD2/testes_rotinas.sql`](../02_scripts_sql/APD2/testes_rotinas.sql)  <br>[`04_evidencias/`](../04_evidencias/) | Executar `rotinas.sql` para criar as 3 Functions, 3 Procedures e 3 Triggers; em seguida, executar `testes_rotinas.sql` instrução por instrução para validar retornos e bloqueios. |
 | **APD3** | [`02_scripts_sql/APD3/segurança.sql`](../02_scripts_sql/APD3/seguran%C3%A7a.sql)  <br>[`02_scripts_sql/APD3/testes_permissoes.sql`](../02_scripts_sql/APD3/testes_permissoes.sql)  <br>[`04_evidencias/`](../04_evidencias/) | Executar `segurança.sql` como `root` para criar papéis, usuários e privilégios (`GRANT`/`REVOKE`); conectar-se com os usuários `comprador_wagner` e `vendedor_ana` e rodar os blocos correspondentes de `testes_permissoes.sql` para comprovar as restrições. |
 | **APD6** | [`01_modelo_logico/Modelo_documentos_NoSQL.png`](../01_modelo_logico/Modelo_documentos_NoSQL.png)  <br>[`02_scripts_nosql/APD6/01_criacao_colecoes.js`](../02_scripts_nosql/APD6/01_criacao_colecoes.js) a `06_exclusoes.js`  <br>[`02_scripts_nosql/APD6/etl/`](../02_scripts_nosql/APD6/etl/) (opcional)  <br>[`02_scripts_nosql/APD6/README.md`](../02_scripts_nosql/APD6/README.md)  <br>[`04_evidencias/`](../04_evidencias/) (prefixo `APD6_`) | Criar o cluster gratuito no MongoDB Atlas e, no mongosh, executar com `load()` os scripts `01` a `06`, nesta ordem (passo a passo em [`02_scripts_nosql/APD6/README.md`](../02_scripts_nosql/APD6/README.md)). Para repetir a demonstração, executar novamente a partir do `01`. O professor acessa com um usuário somente leitura, enviado por canal privado. |
-| **APD7** | [Preencher] | [Preencher] |
 
 > **Orientação:** Conceda acesso de acompanhamento ao professor sempre que tecnicamente possível, preferencialmente com permissões mínimas. Nunca registre senhas, tokens ou chaves de acesso neste documento ou no GitHub; compartilhe credenciais somente por canal privado.
